@@ -37,6 +37,7 @@ graphs, implementing subset and superset repair algorithms based on Abriola et a
 - Input must be a valid Turtle (`.ttl`) RDF file.
 - Node types must be declared using standard `rdf:type` triples (or Turtle's
   `a` shorthand).
+- Sample data can be found and be used as examples from the 'data' folder
 
 ## Stopping the Toolkit
 
