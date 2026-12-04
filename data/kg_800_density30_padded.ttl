@@ -1,0 +1,4261 @@
+@prefix ex: <http://example.org/> .
+
+ex:Player_1 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_1,
+        ex:Club_2,
+        ex:Club_3,
+        ex:Club_4,
+        ex:Club_5,
+        ex:Club_6,
+        ex:Club_7,
+        ex:Club_8,
+        ex:Club_9,
+        ex:Club_10,
+        ex:Club_11 .
+
+ex:Player_2 a ex:Player ;
+    ex:playsFor ex:Club_12,
+        ex:Club_13,
+        ex:Club_14,
+        ex:Club_15,
+        ex:Club_16 .
+
+ex:Player_3 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_17,
+        ex:Club_18,
+        ex:Club_19,
+        ex:Club_20,
+        ex:Club_21,
+        ex:Club_22,
+        ex:Club_23,
+        ex:Club_24,
+        ex:Club_25,
+        ex:Club_26,
+        ex:Club_11,
+        ex:Club_27 .
+
+ex:Player_4 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_28,
+        ex:Club_29,
+        ex:Club_30,
+        ex:Club_31,
+        ex:Club_32,
+        ex:Club_33,
+        ex:Club_34,
+        ex:Club_35,
+        ex:Club_36 .
+
+ex:Player_5 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_37,
+        ex:Club_38,
+        ex:Club_39,
+        ex:Club_40 .
+
+ex:Player_6 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_41,
+        ex:Club_4,
+        ex:Club_42,
+        ex:Club_43,
+        ex:Club_26 .
+
+ex:Player_7 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_45,
+        ex:Club_46,
+        ex:Club_41,
+        ex:Club_47,
+        ex:Club_13,
+        ex:Club_15,
+        ex:Club_48,
+        ex:Club_49,
+        ex:Club_50,
+        ex:Club_51,
+        ex:Club_52 .
+
+ex:Player_8 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_53,
+        ex:Club_54,
+        ex:Club_55,
+        ex:Club_56,
+        ex:Club_57,
+        ex:Club_58,
+        ex:Club_7,
+        ex:Club_59,
+        ex:Club_60,
+        ex:Club_61,
+        ex:Club_62 .
+
+ex:Player_9 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_1,
+        ex:Club_63,
+        ex:Club_64,
+        ex:Club_65,
+        ex:Club_66,
+        ex:Club_67,
+        ex:Club_61,
+        ex:Club_16 .
+
+ex:Player_10 a ex:Player ;
+    ex:playsFor ex:Club_68,
+        ex:Club_69,
+        ex:Club_70,
+        ex:Club_23,
+        ex:Club_71,
+        ex:Club_72,
+        ex:Club_27,
+        ex:Club_73 .
+
+ex:Player_11 a ex:Player ;
+    ex:playsFor ex:Club_74,
+        ex:Club_75,
+        ex:Club_15,
+        ex:Club_25,
+        ex:Club_33,
+        ex:Club_76,
+        ex:Club_61,
+        ex:Club_77,
+        ex:Club_40 .
+
+ex:Player_12 a ex:Player ;
+    ex:playsFor ex:Club_78,
+        ex:Club_79,
+        ex:Club_80,
+        ex:Club_81,
+        ex:Club_66,
+        ex:Club_82,
+        ex:Club_83,
+        ex:Club_35 .
+
+ex:Player_13 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_84,
+        ex:Club_85,
+        ex:Club_67,
+        ex:Club_86 .
+
+ex:Player_14 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_13,
+        ex:Club_87,
+        ex:Club_88,
+        ex:Club_51,
+        ex:Club_16 .
+
+ex:Player_15 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_89,
+        ex:Club_66,
+        ex:Club_67,
+        ex:Club_90,
+        ex:Club_86,
+        ex:Club_35,
+        ex:Club_61 .
+
+ex:Player_16 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_63,
+        ex:Club_91,
+        ex:Club_92,
+        ex:Club_93,
+        ex:Club_7,
+        ex:Club_88,
+        ex:Club_94,
+        ex:Club_95 .
+
+ex:Player_17 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_96,
+        ex:Club_97,
+        ex:Club_74,
+        ex:Club_98,
+        ex:Club_99,
+        ex:Club_100,
+        ex:Club_101,
+        ex:Club_102,
+        ex:Club_103,
+        ex:Club_104,
+        ex:Club_105,
+        ex:Club_106 .
+
+ex:Player_18 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_37,
+        ex:Club_13,
+        ex:Club_14,
+        ex:Club_15,
+        ex:Club_107,
+        ex:Club_108,
+        ex:Club_109,
+        ex:Club_16 .
+
+ex:Player_19 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_74,
+        ex:Club_110,
+        ex:Club_76,
+        ex:Club_111,
+        ex:Club_108,
+        ex:Club_60,
+        ex:Club_27,
+        ex:Club_112 .
+
+ex:Player_20 a ex:Player ;
+    ex:nationality ex:Country_9 .
+
+ex:Player_21 a ex:Player ;
+    ex:playsFor ex:Club_1,
+        ex:Club_13,
+        ex:Club_14,
+        ex:Club_15,
+        ex:Club_114,
+        ex:Club_25,
+        ex:Club_57,
+        ex:Club_40 .
+
+ex:Player_22 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_115,
+        ex:Club_116,
+        ex:Club_46,
+        ex:Club_117,
+        ex:Club_118,
+        ex:Club_66,
+        ex:Club_67,
+        ex:Club_86 .
+
+ex:Player_23 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_63,
+        ex:Club_119,
+        ex:Club_120,
+        ex:Club_30,
+        ex:Club_92,
+        ex:Club_31,
+        ex:Club_121,
+        ex:Club_14,
+        ex:Club_107,
+        ex:Club_57,
+        ex:Club_122,
+        ex:Club_111,
+        ex:Club_26 .
+
+ex:Player_24 a ex:Player ;
+    ex:nationality ex:Country_12 .
+
+ex:Player_25 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_131,
+        ex:Club_13,
+        ex:Club_132,
+        ex:Club_3,
+        ex:Club_60 .
+
+ex:Player_26 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_133,
+        ex:Club_33 .
+
+ex:Player_27 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_134,
+        ex:Club_67,
+        ex:Club_135 .
+
+ex:Player_28 a ex:Player ;
+    ex:nationality ex:Country_11 .
+
+ex:Player_29 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_53,
+        ex:Club_140,
+        ex:Club_92,
+        ex:Club_141,
+        ex:Club_3,
+        ex:Club_42,
+        ex:Club_142,
+        ex:Club_143,
+        ex:Club_144,
+        ex:Club_145,
+        ex:Club_146,
+        ex:Club_36 .
+
+ex:Player_30 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_17,
+        ex:Club_91,
+        ex:Club_123,
+        ex:Club_7,
+        ex:Club_147,
+        ex:Club_148 .
+
+ex:Player_31 a ex:Player ;
+    ex:playsFor ex:Club_44,
+        ex:Club_1,
+        ex:Club_13,
+        ex:Club_30,
+        ex:Club_31,
+        ex:Club_14,
+        ex:Club_3,
+        ex:Club_58,
+        ex:Club_51 .
+
+ex:Player_32 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_149,
+        ex:Club_150,
+        ex:Club_151,
+        ex:Club_152,
+        ex:Club_153,
+        ex:Club_154,
+        ex:Club_109,
+        ex:Club_155 .
+
+ex:Player_33 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_156,
+        ex:Club_157,
+        ex:Club_13,
+        ex:Club_30,
+        ex:Club_14,
+        ex:Club_158,
+        ex:Club_159,
+        ex:Club_64,
+        ex:Club_160,
+        ex:Club_161 .
+
+ex:Player_34 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_115,
+        ex:Club_162,
+        ex:Club_91,
+        ex:Club_123,
+        ex:Club_163,
+        ex:Club_164,
+        ex:Club_93,
+        ex:Club_165,
+        ex:Club_151,
+        ex:Club_109,
+        ex:Club_166 .
+
+ex:Player_35 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_96,
+        ex:Club_156,
+        ex:Club_167,
+        ex:Club_98,
+        ex:Club_100,
+        ex:Club_103,
+        ex:Club_168 .
+
+ex:Player_36 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_46,
+        ex:Club_169,
+        ex:Club_33,
+        ex:Club_66,
+        ex:Club_39,
+        ex:Club_170,
+        ex:Club_82,
+        ex:Club_67,
+        ex:Club_86,
+        ex:Club_171,
+        ex:Club_127 .
+
+ex:Player_37 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_172,
+        ex:Club_173,
+        ex:Club_2,
+        ex:Club_123,
+        ex:Club_12,
+        ex:Club_156,
+        ex:Club_174,
+        ex:Club_175,
+        ex:Club_75,
+        ex:Club_176,
+        ex:Club_111,
+        ex:Club_82,
+        ex:Club_67,
+        ex:Club_153,
+        ex:Club_35,
+        ex:Club_171,
+        ex:Club_127,
+        ex:Club_40,
+        ex:Club_135,
+        ex:Club_177 .
+
+ex:Player_38 a ex:Player ;
+    ex:nationality ex:Country_2 .
+
+ex:Player_39 a ex:Player ;
+    ex:nationality ex:Country_10 .
+
+ex:Player_40 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_74,
+        ex:Club_98,
+        ex:Club_100,
+        ex:Club_103,
+        ex:Club_186 .
+
+ex:Player_41 a ex:Player ;
+    ex:playsFor ex:Club_116,
+        ex:Club_2,
+        ex:Club_178,
+        ex:Club_187,
+        ex:Club_188,
+        ex:Club_154,
+        ex:Club_189 .
+
+ex:Player_42 a ex:Player ;
+    ex:nationality ex:Country_2 .
+
+ex:Player_43 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_1,
+        ex:Club_115,
+        ex:Club_174,
+        ex:Club_188,
+        ex:Club_14,
+        ex:Club_107,
+        ex:Club_181,
+        ex:Club_76,
+        ex:Club_190,
+        ex:Club_129 .
+
+ex:Player_44 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_13,
+        ex:Club_58,
+        ex:Club_16 .
+
+ex:Player_45 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_115,
+        ex:Club_116,
+        ex:Club_118,
+        ex:Club_42,
+        ex:Club_9,
+        ex:Club_191,
+        ex:Club_72,
+        ex:Club_64,
+        ex:Club_192 .
+
+ex:Player_46 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_193,
+        ex:Club_46,
+        ex:Club_30,
+        ex:Club_92,
+        ex:Club_31,
+        ex:Club_14,
+        ex:Club_15,
+        ex:Club_7,
+        ex:Club_192 .
+
+ex:Player_47 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_53,
+        ex:Club_37,
+        ex:Club_194,
+        ex:Club_11,
+        ex:Club_195,
+        ex:Club_196,
+        ex:Club_129,
+        ex:Club_161 .
+
+ex:Player_48 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_116,
+        ex:Club_46,
+        ex:Club_119,
+        ex:Club_163,
+        ex:Club_188,
+        ex:Club_121,
+        ex:Club_107,
+        ex:Club_93,
+        ex:Club_58,
+        ex:Club_61,
+        ex:Club_197,
+        ex:Club_40,
+        ex:Club_135 .
+
+ex:Player_49 a ex:Player ;
+    ex:nationality ex:Country_12 .
+
+ex:Player_50 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_156,
+        ex:Club_188,
+        ex:Club_13,
+        ex:Club_92,
+        ex:Club_14,
+        ex:Club_107,
+        ex:Club_93,
+        ex:Club_151,
+        ex:Club_58,
+        ex:Club_152 .
+
+ex:Player_51 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_116,
+        ex:Club_25,
+        ex:Club_181,
+        ex:Club_57,
+        ex:Club_7,
+        ex:Club_11,
+        ex:Club_198,
+        ex:Club_61 .
+
+ex:Player_52 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_1,
+        ex:Club_13,
+        ex:Club_92,
+        ex:Club_14,
+        ex:Club_181,
+        ex:Club_199,
+        ex:Club_151 .
+
+ex:Player_53 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_57,
+        ex:Club_67,
+        ex:Club_127,
+        ex:Club_129 .
+
+ex:Player_54 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_115,
+        ex:Club_116,
+        ex:Club_13,
+        ex:Club_87,
+        ex:Club_14,
+        ex:Club_200,
+        ex:Club_152,
+        ex:Club_16,
+        ex:Club_161 .
+
+ex:Player_55 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_44 .
+
+ex:Player_56 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_201,
+        ex:Club_202,
+        ex:Club_163,
+        ex:Club_203,
+        ex:Club_204,
+        ex:Club_205,
+        ex:Club_61,
+        ex:Club_177 .
+
+ex:Player_57 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_115,
+        ex:Club_116,
+        ex:Club_13,
+        ex:Club_92,
+        ex:Club_14,
+        ex:Club_111 .
+
+ex:Player_58 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_206 .
+
+ex:Player_59 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_193,
+        ex:Club_1,
+        ex:Club_123,
+        ex:Club_13,
+        ex:Club_87,
+        ex:Club_14,
+        ex:Club_5,
+        ex:Club_33,
+        ex:Club_151,
+        ex:Club_88,
+        ex:Club_40,
+        ex:Club_161,
+        ex:Club_207 .
+
+ex:Player_60 a ex:Player ;
+    ex:playsFor ex:Club_44,
+        ex:Club_1,
+        ex:Club_110,
+        ex:Club_13,
+        ex:Club_87,
+        ex:Club_14,
+        ex:Club_208,
+        ex:Club_64,
+        ex:Club_209,
+        ex:Club_210 .
+
+ex:Player_61 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_84,
+        ex:Club_169,
+        ex:Club_4,
+        ex:Club_211,
+        ex:Club_58,
+        ex:Club_171 .
+
+ex:Player_62 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_13,
+        ex:Club_212,
+        ex:Club_213,
+        ex:Club_135 .
+
+ex:Player_63 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_45,
+        ex:Club_13,
+        ex:Club_15,
+        ex:Club_176,
+        ex:Club_214,
+        ex:Club_77 .
+
+ex:Player_64 a ex:Player ;
+    ex:playsFor ex:Club_44,
+        ex:Club_96,
+        ex:Club_115,
+        ex:Club_215,
+        ex:Club_74,
+        ex:Club_98,
+        ex:Club_100,
+        ex:Club_216,
+        ex:Club_168,
+        ex:Club_217 .
+
+ex:Player_65 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_96,
+        ex:Club_74,
+        ex:Club_98,
+        ex:Club_100,
+        ex:Club_103,
+        ex:Club_93,
+        ex:Club_218 .
+
+ex:Player_66 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_219,
+        ex:Club_115,
+        ex:Club_215,
+        ex:Club_156,
+        ex:Club_167,
+        ex:Club_74,
+        ex:Club_98,
+        ex:Club_100,
+        ex:Club_102,
+        ex:Club_103,
+        ex:Club_104 .
+
+ex:Player_67 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_57 .
+
+ex:Player_68 a ex:Player ;
+    ex:playsFor ex:Club_156,
+        ex:Club_167,
+        ex:Club_15,
+        ex:Club_220,
+        ex:Club_103,
+        ex:Club_33,
+        ex:Club_221 .
+
+ex:Player_69 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_96,
+        ex:Club_100,
+        ex:Club_222 .
+
+ex:Player_70 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_223,
+        ex:Club_224,
+        ex:Club_37,
+        ex:Club_7,
+        ex:Club_111,
+        ex:Club_11,
+        ex:Club_51,
+        ex:Club_40,
+        ex:Club_161,
+        ex:Club_155 .
+
+ex:Player_71 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_151,
+        ex:Club_57,
+        ex:Club_111,
+        ex:Club_225 .
+
+ex:Player_72 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_74,
+        ex:Club_13,
+        ex:Club_87,
+        ex:Club_14,
+        ex:Club_151,
+        ex:Club_226,
+        ex:Club_197,
+        ex:Club_161 .
+
+ex:Player_73 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_68,
+        ex:Club_53,
+        ex:Club_110,
+        ex:Club_227,
+        ex:Club_228,
+        ex:Club_195 .
+
+ex:Player_74 a ex:Player ;
+    ex:playsFor ex:Club_1,
+        ex:Club_37,
+        ex:Club_13,
+        ex:Club_58 .
+
+ex:Player_75 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_13,
+        ex:Club_87,
+        ex:Club_15,
+        ex:Club_229,
+        ex:Club_181,
+        ex:Club_230,
+        ex:Club_16 .
+
+ex:Player_76 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_68,
+        ex:Club_37,
+        ex:Club_206,
+        ex:Club_176,
+        ex:Club_88,
+        ex:Club_11,
+        ex:Club_27,
+        ex:Club_231,
+        ex:Club_40,
+        ex:Club_135 .
+
+ex:Player_77 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_232,
+        ex:Club_179,
+        ex:Club_233,
+        ex:Club_121,
+        ex:Club_234,
+        ex:Club_7,
+        ex:Club_66 .
+
+ex:Player_78 a ex:Player ;
+    ex:playsFor ex:Club_156,
+        ex:Club_13,
+        ex:Club_235,
+        ex:Club_236 .
+
+ex:Player_79 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_237,
+        ex:Club_238,
+        ex:Club_15,
+        ex:Club_111,
+        ex:Club_67,
+        ex:Club_86 .
+
+ex:Player_80 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_33,
+        ex:Club_58,
+        ex:Club_239,
+        ex:Club_66,
+        ex:Club_67,
+        ex:Club_16,
+        ex:Club_210,
+        ex:Club_240 .
+
+ex:Player_81 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_241,
+        ex:Club_4,
+        ex:Club_242,
+        ex:Club_243,
+        ex:Club_244,
+        ex:Club_245 .
+
+ex:Player_82 a ex:Player ;
+    ex:nationality ex:Country_4 .
+
+ex:Player_83 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_246,
+        ex:Club_156,
+        ex:Club_167,
+        ex:Club_100,
+        ex:Club_3,
+        ex:Club_247,
+        ex:Club_186 .
+
+ex:Player_84 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_116,
+        ex:Club_74,
+        ex:Club_14,
+        ex:Club_3,
+        ex:Club_248,
+        ex:Club_249,
+        ex:Club_250,
+        ex:Club_51,
+        ex:Club_161 .
+
+ex:Player_85 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_251,
+        ex:Club_244,
+        ex:Club_39,
+        ex:Club_109,
+        ex:Club_61 .
+
+ex:Player_86 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_12,
+        ex:Club_187,
+        ex:Club_37,
+        ex:Club_13,
+        ex:Club_87,
+        ex:Club_252,
+        ex:Club_64,
+        ex:Club_161 .
+
+ex:Player_87 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_253,
+        ex:Club_254,
+        ex:Club_255,
+        ex:Club_256,
+        ex:Club_257,
+        ex:Club_258,
+        ex:Club_259,
+        ex:Club_67,
+        ex:Club_260,
+        ex:Club_261,
+        ex:Club_40,
+        ex:Club_112 .
+
+ex:Player_88 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_150,
+        ex:Club_115,
+        ex:Club_174,
+        ex:Club_188,
+        ex:Club_13,
+        ex:Club_120,
+        ex:Club_30,
+        ex:Club_31,
+        ex:Club_121,
+        ex:Club_14,
+        ex:Club_262,
+        ex:Club_93,
+        ex:Club_127,
+        ex:Club_263 .
+
+ex:Player_89 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_193,
+        ex:Club_264,
+        ex:Club_44,
+        ex:Club_63,
+        ex:Club_13,
+        ex:Club_120,
+        ex:Club_30,
+        ex:Club_31,
+        ex:Club_14,
+        ex:Club_161 .
+
+ex:Player_90 a ex:Player ;
+    ex:nationality ex:Country_4 .
+
+ex:Player_91 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_115,
+        ex:Club_15,
+        ex:Club_85,
+        ex:Club_243,
+        ex:Club_67,
+        ex:Club_35,
+        ex:Club_61 .
+
+ex:Player_92 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_270,
+        ex:Club_74,
+        ex:Club_271,
+        ex:Club_272,
+        ex:Club_273,
+        ex:Club_274,
+        ex:Club_275,
+        ex:Club_276,
+        ex:Club_277 .
+
+ex:Player_93 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_13,
+        ex:Club_14 .
+
+ex:Player_94 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_193,
+        ex:Club_13,
+        ex:Club_87,
+        ex:Club_14,
+        ex:Club_33,
+        ex:Club_51,
+        ex:Club_16 .
+
+ex:Player_95 a ex:Player ;
+    ex:playsFor ex:Club_1,
+        ex:Club_201,
+        ex:Club_188,
+        ex:Club_9,
+        ex:Club_72,
+        ex:Club_64,
+        ex:Club_154,
+        ex:Club_225,
+        ex:Club_278 .
+
+ex:Player_96 a ex:Player ;
+    ex:nationality ex:Country_2 .
+
+ex:Player_97 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_100,
+        ex:Club_220,
+        ex:Club_103,
+        ex:Club_282,
+        ex:Club_283 .
+
+ex:Player_98 a ex:Player ;
+    ex:nationality ex:Country_8 .
+
+ex:Player_99 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_178,
+        ex:Club_110,
+        ex:Club_89,
+        ex:Club_256,
+        ex:Club_152,
+        ex:Club_285,
+        ex:Club_171,
+        ex:Club_286 .
+
+ex:Player_100 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_183,
+        ex:Club_53,
+        ex:Club_206,
+        ex:Club_208,
+        ex:Club_93,
+        ex:Club_287,
+        ex:Club_197,
+        ex:Club_195 .
+
+ex:Player_101 a ex:Player ;
+    ex:nationality ex:Country_4 .
+
+ex:Player_102 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_187,
+        ex:Club_289,
+        ex:Club_85 .
+
+ex:Player_103 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_74,
+        ex:Club_290,
+        ex:Club_67,
+        ex:Club_197,
+        ex:Club_291,
+        ex:Club_16,
+        ex:Club_135 .
+
+ex:Player_104 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_110,
+        ex:Club_13 .
+
+ex:Player_105 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_115,
+        ex:Club_123,
+        ex:Club_18,
+        ex:Club_290,
+        ex:Club_110,
+        ex:Club_13,
+        ex:Club_15,
+        ex:Club_85,
+        ex:Club_7,
+        ex:Club_152,
+        ex:Club_292,
+        ex:Club_225,
+        ex:Club_213,
+        ex:Club_135,
+        ex:Club_130 .
+
+ex:Player_106 a ex:Player ;
+    ex:nationality ex:Country_6 .
+
+ex:Player_107 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_63,
+        ex:Club_12,
+        ex:Club_13,
+        ex:Club_31,
+        ex:Club_121,
+        ex:Club_14,
+        ex:Club_33,
+        ex:Club_66,
+        ex:Club_296 .
+
+ex:Player_108 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_297,
+        ex:Club_178,
+        ex:Club_20,
+        ex:Club_121,
+        ex:Club_14,
+        ex:Club_298,
+        ex:Club_39,
+        ex:Club_299,
+        ex:Club_40 .
+
+ex:Player_109 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_1,
+        ex:Club_163,
+        ex:Club_42,
+        ex:Club_88,
+        ex:Club_40 .
+
+ex:Player_110 a ex:Player ;
+    ex:playsFor ex:Club_150,
+        ex:Club_116,
+        ex:Club_63,
+        ex:Club_12,
+        ex:Club_290,
+        ex:Club_110,
+        ex:Club_107,
+        ex:Club_25,
+        ex:Club_300,
+        ex:Club_94,
+        ex:Club_153,
+        ex:Club_127,
+        ex:Club_130 .
+
+ex:Player_111 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_301,
+        ex:Club_46,
+        ex:Club_12,
+        ex:Club_156,
+        ex:Club_13,
+        ex:Club_120,
+        ex:Club_30,
+        ex:Club_31,
+        ex:Club_14,
+        ex:Club_302,
+        ex:Club_33,
+        ex:Club_7,
+        ex:Club_64,
+        ex:Club_197,
+        ex:Club_303 .
+
+ex:Player_112 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_304,
+        ex:Club_181,
+        ex:Club_57,
+        ex:Club_9,
+        ex:Club_191,
+        ex:Club_72,
+        ex:Club_198,
+        ex:Club_61,
+        ex:Club_129 .
+
+ex:Player_113 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_68,
+        ex:Club_74,
+        ex:Club_120,
+        ex:Club_30,
+        ex:Club_31,
+        ex:Club_121,
+        ex:Club_14,
+        ex:Club_58,
+        ex:Club_305,
+        ex:Club_197,
+        ex:Club_40,
+        ex:Club_155 .
+
+ex:Player_114 a ex:Player ;
+    ex:playsFor ex:Club_17,
+        ex:Club_78,
+        ex:Club_119,
+        ex:Club_74,
+        ex:Club_306,
+        ex:Club_79,
+        ex:Club_279,
+        ex:Club_42,
+        ex:Club_307,
+        ex:Club_308,
+        ex:Club_249,
+        ex:Club_43,
+        ex:Club_309,
+        ex:Club_310,
+        ex:Club_256,
+        ex:Club_176,
+        ex:Club_171,
+        ex:Club_27 .
+
+ex:Player_115 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_20,
+        ex:Club_120,
+        ex:Club_31,
+        ex:Club_121,
+        ex:Club_14,
+        ex:Club_311,
+        ex:Club_58,
+        ex:Club_247,
+        ex:Club_61,
+        ex:Club_312 .
+
+ex:Player_116 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_96,
+        ex:Club_115,
+        ex:Club_215,
+        ex:Club_98,
+        ex:Club_99,
+        ex:Club_100,
+        ex:Club_103 .
+
+ex:Player_117 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_63,
+        ex:Club_91,
+        ex:Club_174,
+        ex:Club_11,
+        ex:Club_127,
+        ex:Club_135 .
+
+ex:Player_118 a ex:Player ;
+    ex:playsFor ex:Club_96,
+        ex:Club_167,
+        ex:Club_98,
+        ex:Club_99,
+        ex:Club_100,
+        ex:Club_3,
+        ex:Club_216,
+        ex:Club_186 .
+
+ex:Player_119 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_156,
+        ex:Club_3,
+        ex:Club_313,
+        ex:Club_314 .
+
+ex:Player_120 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_195,
+        ex:Club_40 .
+
+ex:Player_121 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_315,
+        ex:Club_53,
+        ex:Club_187,
+        ex:Club_188,
+        ex:Club_316,
+        ex:Club_66,
+        ex:Club_82,
+        ex:Club_67,
+        ex:Club_86,
+        ex:Club_317,
+        ex:Club_95,
+        ex:Club_135 .
+
+ex:Player_122 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_116,
+        ex:Club_63,
+        ex:Club_201,
+        ex:Club_13,
+        ex:Club_92,
+        ex:Club_14,
+        ex:Club_247,
+        ex:Club_182,
+        ex:Club_51 .
+
+ex:Player_123 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_1,
+        ex:Club_318,
+        ex:Club_115,
+        ex:Club_46,
+        ex:Club_37,
+        ex:Club_13,
+        ex:Club_87,
+        ex:Club_181,
+        ex:Club_51,
+        ex:Club_61,
+        ex:Club_40,
+        ex:Club_129 .
+
+ex:Player_124 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_13,
+        ex:Club_31,
+        ex:Club_121,
+        ex:Club_14,
+        ex:Club_319,
+        ex:Club_320,
+        ex:Club_152,
+        ex:Club_129 .
+
+ex:Player_125 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_1,
+        ex:Club_13,
+        ex:Club_92,
+        ex:Club_14,
+        ex:Club_3,
+        ex:Club_57,
+        ex:Club_61,
+        ex:Club_129,
+        ex:Club_161 .
+
+ex:Player_126 a ex:Player ;
+    ex:nationality ex:Country_9 .
+
+ex:Player_127 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_323 .
+
+ex:Player_128 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_68,
+        ex:Club_89,
+        ex:Club_324,
+        ex:Club_9,
+        ex:Club_10,
+        ex:Club_72,
+        ex:Club_40 .
+
+ex:Player_129 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_28,
+        ex:Club_53,
+        ex:Club_187,
+        ex:Club_188,
+        ex:Club_14,
+        ex:Club_135 .
+
+ex:Player_130 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_325,
+        ex:Club_63,
+        ex:Club_68,
+        ex:Club_13,
+        ex:Club_87,
+        ex:Club_326,
+        ex:Club_181,
+        ex:Club_7,
+        ex:Club_11,
+        ex:Club_39,
+        ex:Club_16,
+        ex:Club_40,
+        ex:Club_161 .
+
+ex:Player_131 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_193,
+        ex:Club_1,
+        ex:Club_115,
+        ex:Club_2,
+        ex:Club_31,
+        ex:Club_14,
+        ex:Club_107,
+        ex:Club_327,
+        ex:Club_60,
+        ex:Club_129,
+        ex:Club_155 .
+
+ex:Player_132 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_38,
+        ex:Club_34,
+        ex:Club_40 .
+
+ex:Player_133 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_1,
+        ex:Club_188,
+        ex:Club_197,
+        ex:Club_129 .
+
+ex:Player_134 a ex:Player ;
+    ex:playsFor ex:Club_328,
+        ex:Club_193,
+        ex:Club_178,
+        ex:Club_224,
+        ex:Club_329,
+        ex:Club_13,
+        ex:Club_87,
+        ex:Club_14,
+        ex:Club_330,
+        ex:Club_43,
+        ex:Club_285,
+        ex:Club_40,
+        ex:Club_129 .
+
+ex:Player_135 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_1,
+        ex:Club_121,
+        ex:Club_14,
+        ex:Club_181,
+        ex:Club_129,
+        ex:Club_155 .
+
+ex:Player_136 a ex:Player ;
+    ex:nationality ex:Country_11 .
+
+ex:Player_137 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_63,
+        ex:Club_120,
+        ex:Club_30,
+        ex:Club_31,
+        ex:Club_181,
+        ex:Club_135 .
+
+ex:Player_138 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_1,
+        ex:Club_53,
+        ex:Club_332,
+        ex:Club_195 .
+
+ex:Player_139 a ex:Player ;
+    ex:nationality ex:Country_5 .
+
+ex:Player_140 a ex:Player ;
+    ex:nationality ex:Country_6 .
+
+ex:Player_141 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_1,
+        ex:Club_2,
+        ex:Club_13,
+        ex:Club_87,
+        ex:Club_14,
+        ex:Club_15,
+        ex:Club_181,
+        ex:Club_39,
+        ex:Club_333 .
+
+ex:Player_142 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_201,
+        ex:Club_3,
+        ex:Club_334,
+        ex:Club_151,
+        ex:Club_9,
+        ex:Club_152,
+        ex:Club_64,
+        ex:Club_176 .
+
+ex:Player_143 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_63,
+        ex:Club_12,
+        ex:Club_156,
+        ex:Club_75,
+        ex:Club_121,
+        ex:Club_14,
+        ex:Club_3,
+        ex:Club_262,
+        ex:Club_77,
+        ex:Club_40,
+        ex:Club_295 .
+
+ex:Player_144 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_335 .
+
+ex:Player_145 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_336,
+        ex:Club_13,
+        ex:Club_87,
+        ex:Club_14,
+        ex:Club_337,
+        ex:Club_51 .
+
+ex:Player_146 a ex:Player ;
+    ex:playsFor ex:Club_338,
+        ex:Club_339,
+        ex:Club_3,
+        ex:Club_39,
+        ex:Club_40 .
+
+ex:Player_147 a ex:Player ;
+    ex:playsFor ex:Club_115,
+        ex:Club_13,
+        ex:Club_87,
+        ex:Club_92,
+        ex:Club_14,
+        ex:Club_57,
+        ex:Club_291,
+        ex:Club_16,
+        ex:Club_161 .
+
+ex:Player_148 a ex:Player ;
+    ex:nationality ex:Country_7 .
+
+ex:Player_149 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_340,
+        ex:Club_341,
+        ex:Club_342,
+        ex:Club_343,
+        ex:Club_344,
+        ex:Club_345,
+        ex:Club_346,
+        ex:Club_347,
+        ex:Club_348 .
+
+ex:Player_150 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_91,
+        ex:Club_180,
+        ex:Club_93,
+        ex:Club_213 .
+
+ex:Player_151 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_349,
+        ex:Club_28,
+        ex:Club_1,
+        ex:Club_116,
+        ex:Club_46,
+        ex:Club_63,
+        ex:Club_91,
+        ex:Club_12,
+        ex:Club_178,
+        ex:Club_350,
+        ex:Club_179,
+        ex:Club_120,
+        ex:Club_30,
+        ex:Club_31,
+        ex:Club_14,
+        ex:Club_351,
+        ex:Club_181,
+        ex:Club_291 .
+
+ex:Player_152 a ex:Player ;
+    ex:nationality ex:Country_1 .
+
+ex:Player_153 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_121,
+        ex:Club_14,
+        ex:Club_151,
+        ex:Club_11,
+        ex:Club_353,
+        ex:Club_61 .
+
+ex:Player_154 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_107,
+        ex:Club_57,
+        ex:Club_155 .
+
+ex:Player_155 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_14,
+        ex:Club_40 .
+
+ex:Player_156 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_46,
+        ex:Club_123,
+        ex:Club_20,
+        ex:Club_23,
+        ex:Club_38,
+        ex:Club_88,
+        ex:Club_154,
+        ex:Club_61,
+        ex:Club_40 .
+
+ex:Player_157 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_15,
+        ex:Club_9,
+        ex:Club_16,
+        ex:Club_40 .
+
+ex:Player_158 a ex:Player ;
+    ex:playsFor ex:Club_1,
+        ex:Club_180,
+        ex:Club_141,
+        ex:Club_255,
+        ex:Club_182,
+        ex:Club_135 .
+
+ex:Player_159 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_354,
+        ex:Club_12,
+        ex:Club_13,
+        ex:Club_87,
+        ex:Club_14,
+        ex:Club_15,
+        ex:Club_355,
+        ex:Club_58,
+        ex:Club_7,
+        ex:Club_66,
+        ex:Club_356,
+        ex:Club_16 .
+
+ex:Player_160 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_13,
+        ex:Club_87,
+        ex:Club_14,
+        ex:Club_114,
+        ex:Club_33,
+        ex:Club_357,
+        ex:Club_57,
+        ex:Club_58,
+        ex:Club_291,
+        ex:Club_161,
+        ex:Club_135 .
+
+ex:Player_161 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_156,
+        ex:Club_13,
+        ex:Club_92,
+        ex:Club_14,
+        ex:Club_3,
+        ex:Club_181,
+        ex:Club_33,
+        ex:Club_64,
+        ex:Club_11,
+        ex:Club_16,
+        ex:Club_161 .
+
+ex:Player_162 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_358,
+        ex:Club_187,
+        ex:Club_359,
+        ex:Club_85,
+        ex:Club_82,
+        ex:Club_67,
+        ex:Club_86,
+        ex:Club_83,
+        ex:Club_171 .
+
+ex:Player_163 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_13,
+        ex:Club_92,
+        ex:Club_57 .
+
+ex:Player_164 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_63,
+        ex:Club_179,
+        ex:Club_188,
+        ex:Club_13,
+        ex:Club_14,
+        ex:Club_181,
+        ex:Club_313,
+        ex:Club_64,
+        ex:Club_192,
+        ex:Club_51,
+        ex:Club_127,
+        ex:Club_161,
+        ex:Club_236 .
+
+ex:Player_165 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_46,
+        ex:Club_63,
+        ex:Club_360,
+        ex:Club_56,
+        ex:Club_291 .
+
+ex:Player_166 a ex:Player ;
+    ex:playsFor ex:Club_187,
+        ex:Club_85,
+        ex:Club_67,
+        ex:Club_86,
+        ex:Club_109 .
+
+ex:Player_167 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_361,
+        ex:Club_362,
+        ex:Club_96,
+        ex:Club_100,
+        ex:Club_15,
+        ex:Club_220,
+        ex:Club_103,
+        ex:Club_33,
+        ex:Club_221,
+        ex:Club_363,
+        ex:Club_364,
+        ex:Club_207 .
+
+ex:Player_168 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_215,
+        ex:Club_100,
+        ex:Club_15,
+        ex:Club_220,
+        ex:Club_3,
+        ex:Club_216,
+        ex:Club_365,
+        ex:Club_168,
+        ex:Club_366,
+        ex:Club_367 .
+
+ex:Player_169 a ex:Player ;
+    ex:nationality ex:Country_8 .
+
+ex:Player_170 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_96,
+        ex:Club_115,
+        ex:Club_215,
+        ex:Club_100,
+        ex:Club_3,
+        ex:Club_216,
+        ex:Club_103,
+        ex:Club_370,
+        ex:Club_168,
+        ex:Club_366 .
+
+ex:Player_171 a ex:Player ;
+    ex:playsFor ex:Club_44,
+        ex:Club_74,
+        ex:Club_13,
+        ex:Club_120,
+        ex:Club_30,
+        ex:Club_31,
+        ex:Club_14,
+        ex:Club_371,
+        ex:Club_33,
+        ex:Club_151 .
+
+ex:Player_172 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_270,
+        ex:Club_74,
+        ex:Club_3,
+        ex:Club_154,
+        ex:Club_52,
+        ex:Club_236 .
+
+ex:Player_173 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_91,
+        ex:Club_13,
+        ex:Club_15,
+        ex:Club_42,
+        ex:Club_111 .
+
+ex:Player_174 a ex:Player ;
+    ex:playsFor ex:Club_372,
+        ex:Club_373,
+        ex:Club_374,
+        ex:Club_375,
+        ex:Club_248,
+        ex:Club_376,
+        ex:Club_377,
+        ex:Club_236 .
+
+ex:Player_175 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_53,
+        ex:Club_201,
+        ex:Club_179,
+        ex:Club_42,
+        ex:Club_154,
+        ex:Club_195,
+        ex:Club_299,
+        ex:Club_196,
+        ex:Club_40 .
+
+ex:Player_176 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_270,
+        ex:Club_115,
+        ex:Club_378,
+        ex:Club_174,
+        ex:Club_379,
+        ex:Club_380,
+        ex:Club_72,
+        ex:Club_381,
+        ex:Club_276,
+        ex:Club_27,
+        ex:Club_213,
+        ex:Club_236 .
+
+ex:Player_177 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_382,
+        ex:Club_383,
+        ex:Club_53,
+        ex:Club_188,
+        ex:Club_384,
+        ex:Club_71,
+        ex:Club_291,
+        ex:Club_195 .
+
+ex:Player_178 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_150,
+        ex:Club_91,
+        ex:Club_53,
+        ex:Club_74,
+        ex:Club_110,
+        ex:Club_163,
+        ex:Club_180,
+        ex:Club_120,
+        ex:Club_30,
+        ex:Club_92,
+        ex:Club_31,
+        ex:Club_121,
+        ex:Club_93,
+        ex:Club_58 .
+
+ex:Player_179 a ex:Player ;
+    ex:nationality ex:Country_10 .
+
+ex:Player_180 a ex:Player ;
+    ex:playsFor ex:Club_51 .
+
+ex:Player_181 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_13,
+        ex:Club_14,
+        ex:Club_57,
+        ex:Club_198,
+        ex:Club_127 .
+
+ex:Player_182 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_1 .
+
+ex:Player_183 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_74,
+        ex:Club_92,
+        ex:Club_31,
+        ex:Club_64,
+        ex:Club_305,
+        ex:Club_109 .
+
+ex:Player_184 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_84,
+        ex:Club_187,
+        ex:Club_316,
+        ex:Club_67,
+        ex:Club_90,
+        ex:Club_86 .
+
+ex:Player_185 a ex:Player ;
+    ex:nationality ex:Country_9 .
+
+ex:Player_186 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_1,
+        ex:Club_115,
+        ex:Club_41,
+        ex:Club_187,
+        ex:Club_156,
+        ex:Club_74,
+        ex:Club_37,
+        ex:Club_30,
+        ex:Club_92,
+        ex:Club_31,
+        ex:Club_121,
+        ex:Club_14,
+        ex:Club_262,
+        ex:Club_151,
+        ex:Club_192,
+        ex:Club_11,
+        ex:Club_197,
+        ex:Club_129,
+        ex:Club_155 .
+
+ex:Player_187 a ex:Player ;
+    ex:nationality ex:Country_9 .
+
+ex:Player_188 a ex:Player ;
+    ex:playsFor ex:Club_390,
+        ex:Club_391,
+        ex:Club_392,
+        ex:Club_40,
+        ex:Club_155 .
+
+ex:Player_189 a ex:Player ;
+    ex:nationality ex:Country_1 .
+
+ex:Player_190 a ex:Player ;
+    ex:nationality ex:Country_2 .
+
+ex:Player_191 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_63,
+        ex:Club_37,
+        ex:Club_14,
+        ex:Club_118,
+        ex:Club_396,
+        ex:Club_397,
+        ex:Club_7,
+        ex:Club_398,
+        ex:Club_127 .
+
+ex:Player_192 a ex:Player ;
+    ex:playsFor ex:Club_15,
+        ex:Club_3,
+        ex:Club_26,
+        ex:Club_16,
+        ex:Club_195,
+        ex:Club_196 .
+
+ex:Player_193 a ex:Player ;
+    ex:playsFor ex:Club_44,
+        ex:Club_96,
+        ex:Club_115,
+        ex:Club_215,
+        ex:Club_399,
+        ex:Club_74,
+        ex:Club_98,
+        ex:Club_100,
+        ex:Club_216,
+        ex:Club_168,
+        ex:Club_221,
+        ex:Club_52 .
+
+ex:Player_194 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_100,
+        ex:Club_103,
+        ex:Club_93,
+        ex:Club_218,
+        ex:Club_168,
+        ex:Club_400 .
+
+ex:Player_195 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_96,
+        ex:Club_100,
+        ex:Club_103,
+        ex:Club_218,
+        ex:Club_282,
+        ex:Club_283 .
+
+ex:Player_196 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_169,
+        ex:Club_90,
+        ex:Club_86,
+        ex:Club_154,
+        ex:Club_401,
+        ex:Club_171,
+        ex:Club_40,
+        ex:Club_112 .
+
+ex:Player_197 a ex:Player ;
+    ex:nationality ex:Country_10 .
+
+ex:Player_198 a ex:Player ;
+    ex:nationality ex:Country_11 .
+
+ex:Player_199 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_91,
+        ex:Club_2,
+        ex:Club_204,
+        ex:Club_56,
+        ex:Club_42,
+        ex:Club_107,
+        ex:Club_7,
+        ex:Club_225,
+        ex:Club_61 .
+
+ex:Player_200 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_123,
+        ex:Club_188,
+        ex:Club_107,
+        ex:Club_249,
+        ex:Club_144 .
+
+ex:Player_201 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_123,
+        ex:Club_53,
+        ex:Club_13,
+        ex:Club_31,
+        ex:Club_14,
+        ex:Club_33,
+        ex:Club_11,
+        ex:Club_190,
+        ex:Club_51,
+        ex:Club_197,
+        ex:Club_16,
+        ex:Club_263,
+        ex:Club_36 .
+
+ex:Player_202 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_87,
+        ex:Club_120,
+        ex:Club_30,
+        ex:Club_121,
+        ex:Club_14,
+        ex:Club_7,
+        ex:Club_112 .
+
+ex:Player_203 a ex:Player ;
+    ex:playsFor ex:Club_63,
+        ex:Club_402,
+        ex:Club_403,
+        ex:Club_109,
+        ex:Club_61,
+        ex:Club_404,
+        ex:Club_405,
+        ex:Club_406 .
+
+ex:Player_204 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_120,
+        ex:Club_121,
+        ex:Club_93 .
+
+ex:Player_205 a ex:Player ;
+    ex:nationality ex:Country_1 .
+
+ex:Player_206 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_13,
+        ex:Club_120,
+        ex:Club_30,
+        ex:Club_31,
+        ex:Club_14,
+        ex:Club_15,
+        ex:Club_51 .
+
+ex:Player_207 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_407,
+        ex:Club_1,
+        ex:Club_13,
+        ex:Club_408,
+        ex:Club_281 .
+
+ex:Player_208 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_1,
+        ex:Club_13,
+        ex:Club_121,
+        ex:Club_14,
+        ex:Club_15,
+        ex:Club_262,
+        ex:Club_181,
+        ex:Club_57,
+        ex:Club_40,
+        ex:Club_155 .
+
+ex:Player_209 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_46,
+        ex:Club_37,
+        ex:Club_188,
+        ex:Club_30,
+        ex:Club_31,
+        ex:Club_14,
+        ex:Club_107,
+        ex:Club_33,
+        ex:Club_64,
+        ex:Club_176 .
+
+ex:Player_210 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_390,
+        ex:Club_392,
+        ex:Club_40,
+        ex:Club_295 .
+
+ex:Player_211 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_33,
+        ex:Club_67,
+        ex:Club_86,
+        ex:Club_77 .
+
+ex:Player_212 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_1,
+        ex:Club_115,
+        ex:Club_188,
+        ex:Club_144,
+        ex:Club_409,
+        ex:Club_154,
+        ex:Club_60,
+        ex:Club_127,
+        ex:Club_291,
+        ex:Club_410,
+        ex:Club_213,
+        ex:Club_40,
+        ex:Club_112 .
+
+ex:Player_213 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_68,
+        ex:Club_53,
+        ex:Club_188,
+        ex:Club_14,
+        ex:Club_88,
+        ex:Club_11,
+        ex:Club_61,
+        ex:Club_40 .
+
+ex:Player_214 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_411,
+        ex:Club_100,
+        ex:Club_412,
+        ex:Club_413,
+        ex:Club_414,
+        ex:Club_415,
+        ex:Club_220,
+        ex:Club_416,
+        ex:Club_282 .
+
+ex:Player_215 a ex:Player ;
+    ex:playsFor ex:Club_15 .
+
+ex:Player_216 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_116,
+        ex:Club_119,
+        ex:Club_417,
+        ex:Club_225 .
+
+ex:Player_217 a ex:Player ;
+    ex:nationality ex:Country_4 .
+
+ex:Player_218 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_94 .
+
+ex:Player_219 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_357,
+        ex:Club_197,
+        ex:Club_254,
+        ex:Club_205,
+        ex:Club_125,
+        ex:Club_76 .
+
+ex:Player_220 a ex:Player ;
+    ex:playsFor ex:Club_3,
+        ex:Club_385,
+        ex:Club_395,
+        ex:Club_55,
+        ex:Club_399,
+        ex:Club_218 .
+
+ex:Player_221 a ex:Player ;
+    ex:playsFor ex:Club_412,
+        ex:Club_357 .
+
+ex:Player_222 a ex:Player ;
+    ex:playsFor ex:Club_26,
+        ex:Club_286,
+        ex:Club_128,
+        ex:Club_63 .
+
+ex:Player_223 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_411,
+        ex:Club_238 .
+
+ex:Player_224 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_287,
+        ex:Club_305,
+        ex:Club_163,
+        ex:Club_387,
+        ex:Club_227 .
+
+ex:Player_225 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_259,
+        ex:Club_219,
+        ex:Club_281,
+        ex:Club_229,
+        ex:Club_82,
+        ex:Club_381 .
+
+ex:Player_226 a ex:Player ;
+    ex:playsFor ex:Club_133,
+        ex:Club_385,
+        ex:Club_127,
+        ex:Club_327 .
+
+ex:Player_227 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_249,
+        ex:Club_321,
+        ex:Club_123,
+        ex:Club_141,
+        ex:Club_226 .
+
+ex:Player_228 a ex:Player ;
+    ex:nationality ex:Country_7 .
+
+ex:Player_229 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_78,
+        ex:Club_119 .
+
+ex:Player_230 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_79,
+        ex:Club_362,
+        ex:Club_110,
+        ex:Club_33,
+        ex:Club_213,
+        ex:Club_209 .
+
+ex:Player_231 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_239,
+        ex:Club_213,
+        ex:Club_32,
+        ex:Club_106,
+        ex:Club_216 .
+
+ex:Player_232 a ex:Player ;
+    ex:nationality ex:Country_5 .
+
+ex:Player_233 a ex:Player ;
+    ex:playsFor ex:Club_181 .
+
+ex:Player_234 a ex:Player ;
+    ex:playsFor ex:Club_215,
+        ex:Club_276,
+        ex:Club_383,
+        ex:Club_377 .
+
+ex:Player_235 a ex:Player ;
+    ex:playsFor ex:Club_113,
+        ex:Club_250,
+        ex:Club_140,
+        ex:Club_224,
+        ex:Club_249 .
+
+ex:Player_236 a ex:Player ;
+    ex:nationality ex:Country_8 .
+
+ex:Player_237 a ex:Player ;
+    ex:nationality ex:Country_9 .
+
+ex:Player_238 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_289,
+        ex:Club_340,
+        ex:Club_14,
+        ex:Club_43,
+        ex:Club_330 .
+
+ex:Player_239 a ex:Player ;
+    ex:playsFor ex:Club_237,
+        ex:Club_94 .
+
+ex:Player_240 a ex:Player ;
+    ex:nationality ex:Country_9 .
+
+ex:Player_241 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_173,
+        ex:Club_390,
+        ex:Club_195 .
+
+ex:Player_242 a ex:Player ;
+    ex:playsFor ex:Club_130,
+        ex:Club_42,
+        ex:Club_241,
+        ex:Club_10 .
+
+ex:Player_243 a ex:Player ;
+    ex:playsFor ex:Club_27,
+        ex:Club_180,
+        ex:Club_115,
+        ex:Club_333,
+        ex:Club_36 .
+
+ex:Player_244 a ex:Player ;
+    ex:playsFor ex:Club_387 .
+
+ex:Player_245 a ex:Player ;
+    ex:nationality ex:Country_7 .
+
+ex:Player_246 a ex:Player ;
+    ex:playsFor ex:Club_123,
+        ex:Club_65 .
+
+ex:Player_247 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_59,
+        ex:Club_289,
+        ex:Club_112,
+        ex:Club_239,
+        ex:Club_359,
+        ex:Club_132 .
+
+ex:Player_248 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_311,
+        ex:Club_383 .
+
+ex:Player_249 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_399 .
+
+ex:Player_250 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_56,
+        ex:Club_297,
+        ex:Club_14 .
+
+ex:Player_251 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_347,
+        ex:Club_193,
+        ex:Club_204,
+        ex:Club_367,
+        ex:Club_102 .
+
+ex:Player_252 a ex:Player ;
+    ex:nationality ex:Country_10 .
+
+ex:Player_253 a ex:Player ;
+    ex:playsFor ex:Club_308,
+        ex:Club_413,
+        ex:Club_62,
+        ex:Club_408,
+        ex:Club_290,
+        ex:Club_401 .
+
+ex:Player_254 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_273,
+        ex:Club_220,
+        ex:Club_339 .
+
+ex:Player_255 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_260 .
+
+ex:Player_256 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_7,
+        ex:Club_216,
+        ex:Club_251 .
+
+ex:Player_257 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_186,
+        ex:Club_326,
+        ex:Club_236,
+        ex:Club_363 .
+
+ex:Player_258 a ex:Player ;
+    ex:nationality ex:Country_11 .
+
+ex:Player_259 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_414,
+        ex:Club_276,
+        ex:Club_397,
+        ex:Club_248,
+        ex:Club_239 .
+
+ex:Player_260 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_304,
+        ex:Club_138,
+        ex:Club_166,
+        ex:Club_126,
+        ex:Club_45,
+        ex:Club_143 .
+
+ex:Player_261 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_385,
+        ex:Club_238 .
+
+ex:Player_262 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_343,
+        ex:Club_195,
+        ex:Club_173,
+        ex:Club_15,
+        ex:Club_254 .
+
+ex:Player_263 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_250,
+        ex:Club_109 .
+
+ex:Player_264 a ex:Player ;
+    ex:playsFor ex:Club_175,
+        ex:Club_144,
+        ex:Club_306 .
+
+ex:Player_265 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_285,
+        ex:Club_6,
+        ex:Club_265 .
+
+ex:Player_266 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_124 .
+
+ex:Player_267 a ex:Player ;
+    ex:nationality ex:Country_12 .
+
+ex:Player_268 a ex:Player ;
+    ex:playsFor ex:Club_331,
+        ex:Club_365,
+        ex:Club_252,
+        ex:Club_230 .
+
+ex:Player_269 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_151 .
+
+ex:Player_270 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_355,
+        ex:Club_125,
+        ex:Club_157,
+        ex:Club_340 .
+
+ex:Player_271 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_243,
+        ex:Club_284,
+        ex:Club_272 .
+
+ex:Player_272 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_382,
+        ex:Club_282,
+        ex:Club_170,
+        ex:Club_181 .
+
+ex:Player_273 a ex:Player ;
+    ex:playsFor ex:Club_139,
+        ex:Club_157,
+        ex:Club_129,
+        ex:Club_119 .
+
+ex:Player_274 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_99,
+        ex:Club_162,
+        ex:Club_62,
+        ex:Club_381,
+        ex:Club_275,
+        ex:Club_391 .
+
+ex:Player_275 a ex:Player ;
+    ex:nationality ex:Country_12 .
+
+ex:Player_276 a ex:Player ;
+    ex:playsFor ex:Club_142,
+        ex:Club_371,
+        ex:Club_302,
+        ex:Club_390 .
+
+ex:Player_277 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_145,
+        ex:Club_52,
+        ex:Club_100,
+        ex:Club_152,
+        ex:Club_117 .
+
+ex:Player_278 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_155,
+        ex:Club_8 .
+
+ex:Player_279 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_65,
+        ex:Club_141,
+        ex:Club_24,
+        ex:Club_28,
+        ex:Club_284 .
+
+ex:Player_280 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_65,
+        ex:Club_327,
+        ex:Club_386,
+        ex:Club_252,
+        ex:Club_53,
+        ex:Club_7 .
+
+ex:Player_281 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_241,
+        ex:Club_246,
+        ex:Club_226 .
+
+ex:Player_282 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_27,
+        ex:Club_130 .
+
+ex:Player_283 a ex:Player ;
+    ex:nationality ex:Country_5 .
+
+ex:Player_284 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_38,
+        ex:Club_296,
+        ex:Club_323,
+        ex:Club_352 .
+
+ex:Player_285 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_77,
+        ex:Club_416 .
+
+ex:Player_286 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_44,
+        ex:Club_128,
+        ex:Club_61 .
+
+ex:Player_287 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_311,
+        ex:Club_306,
+        ex:Club_405,
+        ex:Club_317 .
+
+ex:Player_288 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_195,
+        ex:Club_231,
+        ex:Club_227,
+        ex:Club_153,
+        ex:Club_302 .
+
+ex:Player_289 a ex:Player ;
+    ex:playsFor ex:Club_292,
+        ex:Club_318,
+        ex:Club_31 .
+
+ex:Player_290 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_51,
+        ex:Club_391,
+        ex:Club_107,
+        ex:Club_321,
+        ex:Club_109,
+        ex:Club_136 .
+
+ex:Player_291 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_81 .
+
+ex:Player_292 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_283,
+        ex:Club_39 .
+
+ex:Player_293 a ex:Player ;
+    ex:playsFor ex:Club_210 .
+
+ex:Player_294 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_305,
+        ex:Club_241,
+        ex:Club_150,
+        ex:Club_17,
+        ex:Club_119,
+        ex:Club_148 .
+
+ex:Player_295 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_360,
+        ex:Club_233,
+        ex:Club_37 .
+
+ex:Player_296 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_136,
+        ex:Club_404 .
+
+ex:Player_297 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_339,
+        ex:Club_412,
+        ex:Club_102,
+        ex:Club_218,
+        ex:Club_59 .
+
+ex:Player_298 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_332,
+        ex:Club_77 .
+
+ex:Player_299 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_37,
+        ex:Club_31 .
+
+ex:Player_300 a ex:Player ;
+    ex:playsFor ex:Club_305,
+        ex:Club_384,
+        ex:Club_292 .
+
+ex:Player_301 a ex:Player ;
+    ex:nationality ex:Country_8 .
+
+ex:Player_302 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_140,
+        ex:Club_257,
+        ex:Club_277,
+        ex:Club_253 .
+
+ex:Player_303 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_307 .
+
+ex:Player_304 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_377,
+        ex:Club_166,
+        ex:Club_310,
+        ex:Club_129 .
+
+ex:Player_305 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_118 .
+
+ex:Player_306 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_301,
+        ex:Club_11,
+        ex:Club_392,
+        ex:Club_345,
+        ex:Club_138 .
+
+ex:Player_307 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_391 .
+
+ex:Player_308 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_266,
+        ex:Club_334,
+        ex:Club_227,
+        ex:Club_143 .
+
+ex:Player_309 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_224,
+        ex:Club_326,
+        ex:Club_417,
+        ex:Club_252,
+        ex:Club_47 .
+
+ex:Player_310 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_210,
+        ex:Club_171,
+        ex:Club_165 .
+
+ex:Player_311 a ex:Player ;
+    ex:nationality ex:Country_11 .
+
+ex:Player_312 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_356,
+        ex:Club_254,
+        ex:Club_148,
+        ex:Club_340 .
+
+ex:Player_313 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_19,
+        ex:Club_233,
+        ex:Club_46,
+        ex:Club_162,
+        ex:Club_130 .
+
+ex:Player_314 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_396 .
+
+ex:Player_315 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_1,
+        ex:Club_337,
+        ex:Club_278,
+        ex:Club_237,
+        ex:Club_212 .
+
+ex:Player_316 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_266,
+        ex:Club_186 .
+
+ex:Player_317 a ex:Player ;
+    ex:nationality ex:Country_1 .
+
+ex:Player_318 a ex:Player ;
+    ex:nationality ex:Country_11 ;
+    ex:playsFor ex:Club_282,
+        ex:Club_68,
+        ex:Club_148 .
+
+ex:Player_319 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_249,
+        ex:Club_63,
+        ex:Club_15,
+        ex:Club_323,
+        ex:Club_312,
+        ex:Club_410 .
+
+ex:Player_320 a ex:Player ;
+    ex:playsFor ex:Club_82,
+        ex:Club_160,
+        ex:Club_283,
+        ex:Club_8,
+        ex:Club_209,
+        ex:Club_48 .
+
+ex:Player_321 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_237 .
+
+ex:Player_322 a ex:Player ;
+    ex:nationality ex:Country_7 .
+
+ex:Player_323 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_248,
+        ex:Club_242,
+        ex:Club_125,
+        ex:Club_234 .
+
+ex:Player_324 a ex:Player ;
+    ex:playsFor ex:Club_197,
+        ex:Club_98 .
+
+ex:Player_325 a ex:Player ;
+    ex:nationality ex:Country_9 ;
+    ex:playsFor ex:Club_383,
+        ex:Club_70,
+        ex:Club_36,
+        ex:Club_142,
+        ex:Club_396 .
+
+ex:Player_326 a ex:Player ;
+    ex:nationality ex:Country_12 .
+
+ex:Player_327 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_372,
+        ex:Club_153,
+        ex:Club_301 .
+
+ex:Player_328 a ex:Player ;
+    ex:nationality ex:Country_8 .
+
+ex:Player_329 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_391,
+        ex:Club_279,
+        ex:Club_194,
+        ex:Club_234,
+        ex:Club_165 .
+
+ex:Player_330 a ex:Player ;
+    ex:nationality ex:Country_9 .
+
+ex:Player_331 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_382,
+        ex:Club_243,
+        ex:Club_362 .
+
+ex:Player_332 a ex:Player ;
+    ex:playsFor ex:Club_340,
+        ex:Club_406,
+        ex:Club_334,
+        ex:Club_78 .
+
+ex:Player_333 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_65 .
+
+ex:Player_334 a ex:Player ;
+    ex:nationality ex:Country_11 .
+
+ex:Player_335 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_74,
+        ex:Club_210,
+        ex:Club_336,
+        ex:Club_80,
+        ex:Club_39,
+        ex:Club_241 .
+
+ex:Player_336 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_320,
+        ex:Club_355,
+        ex:Club_204 .
+
+ex:Player_337 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_169 .
+
+ex:Player_338 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_195,
+        ex:Club_163,
+        ex:Club_321,
+        ex:Club_368,
+        ex:Club_389 .
+
+ex:Player_339 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_19,
+        ex:Club_317,
+        ex:Club_36,
+        ex:Club_121,
+        ex:Club_324 .
+
+ex:Player_340 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_117,
+        ex:Club_383,
+        ex:Club_47 .
+
+ex:Player_341 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_390 .
+
+ex:Player_342 a ex:Player ;
+    ex:nationality ex:Country_11 .
+
+ex:Player_343 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_408,
+        ex:Club_29,
+        ex:Club_151 .
+
+ex:Player_344 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_221,
+        ex:Club_75,
+        ex:Club_126 .
+
+ex:Player_345 a ex:Player ;
+    ex:nationality ex:Country_4 .
+
+ex:Player_346 a ex:Player ;
+    ex:nationality ex:Country_10 .
+
+ex:Player_347 a ex:Player ;
+    ex:nationality ex:Country_2 .
+
+ex:Player_348 a ex:Player ;
+    ex:nationality ex:Country_5 .
+
+ex:Player_349 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_148,
+        ex:Club_347,
+        ex:Club_280,
+        ex:Club_81 .
+
+ex:Player_350 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_177,
+        ex:Club_301,
+        ex:Club_154,
+        ex:Club_328 .
+
+ex:Player_351 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_129,
+        ex:Club_234,
+        ex:Club_155,
+        ex:Club_102,
+        ex:Club_197,
+        ex:Club_248 .
+
+ex:Player_352 a ex:Player ;
+    ex:nationality ex:Country_11 .
+
+ex:Player_353 a ex:Player ;
+    ex:nationality ex:Country_3 ;
+    ex:playsFor ex:Club_152,
+        ex:Club_359,
+        ex:Club_12,
+        ex:Club_338,
+        ex:Club_203 .
+
+ex:Player_354 a ex:Player ;
+    ex:playsFor ex:Club_290 .
+
+ex:Player_355 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_26,
+        ex:Club_311,
+        ex:Club_382,
+        ex:Club_255,
+        ex:Club_147,
+        ex:Club_398 .
+
+ex:Player_356 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_411,
+        ex:Club_181,
+        ex:Club_113,
+        ex:Club_326,
+        ex:Club_98 .
+
+ex:Player_357 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_348,
+        ex:Club_387,
+        ex:Club_370 .
+
+ex:Player_358 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_71,
+        ex:Club_322,
+        ex:Club_50,
+        ex:Club_331,
+        ex:Club_21,
+        ex:Club_159 .
+
+ex:Player_359 a ex:Player ;
+    ex:nationality ex:Country_6 ;
+    ex:playsFor ex:Club_297 .
+
+ex:Player_360 a ex:Player ;
+    ex:playsFor ex:Club_68,
+        ex:Club_47,
+        ex:Club_152,
+        ex:Club_168,
+        ex:Club_383,
+        ex:Club_213 .
+
+ex:Player_361 a ex:Player ;
+    ex:nationality ex:Country_12 ;
+    ex:playsFor ex:Club_68,
+        ex:Club_403 .
+
+ex:Player_362 a ex:Player ;
+    ex:nationality ex:Country_8 .
+
+ex:Player_363 a ex:Player ;
+    ex:playsFor ex:Club_247,
+        ex:Club_413,
+        ex:Club_152 .
+
+ex:Player_364 a ex:Player ;
+    ex:nationality ex:Country_10 ;
+    ex:playsFor ex:Club_412,
+        ex:Club_59,
+        ex:Club_240 .
+
+ex:Player_365 a ex:Player ;
+    ex:nationality ex:Country_1 ;
+    ex:playsFor ex:Club_387,
+        ex:Club_116 .
+
+ex:Player_366 a ex:Player ;
+    ex:nationality ex:Country_4 ;
+    ex:playsFor ex:Club_346,
+        ex:Club_204,
+        ex:Club_412,
+        ex:Club_286,
+        ex:Club_188,
+        ex:Club_47 .
+
+ex:Player_367 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_136 .
+
+ex:Player_368 a ex:Player ;
+    ex:nationality ex:Country_8 ;
+    ex:playsFor ex:Club_233 .
+
+ex:Club_1 a ex:Club .
+
+ex:Club_2 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_3 a ex:Club .
+
+ex:Club_4 a ex:Club .
+
+ex:Club_5 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_6 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_7 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_8 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_9 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_10 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_11 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_12 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_13 a ex:Club .
+
+ex:Club_14 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_15 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_16 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_17 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_18 a ex:Club .
+
+ex:Club_19 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_20 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_21 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_22 a ex:Club .
+
+ex:Club_23 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_24 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_25 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_26 a ex:Club .
+
+ex:Club_27 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_28 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_29 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_30 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_31 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_32 a ex:Club .
+
+ex:Club_33 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_34 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_35 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_36 a ex:Club .
+
+ex:Club_37 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_38 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_39 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_40 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_41 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_42 a ex:Club .
+
+ex:Club_43 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_44 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_45 a ex:Club .
+
+ex:Club_46 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_47 a ex:Club .
+
+ex:Club_48 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_49 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_50 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_51 a ex:Club .
+
+ex:Club_52 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_53 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_54 a ex:Club .
+
+ex:Club_55 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_56 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_57 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_58 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_59 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_60 a ex:Club .
+
+ex:Club_61 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_62 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_63 a ex:Club .
+
+ex:Club_64 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_65 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_66 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_67 a ex:Club .
+
+ex:Club_68 a ex:Club .
+
+ex:Club_69 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_70 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_71 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_72 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_73 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_74 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_75 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_76 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_77 a ex:Club .
+
+ex:Club_78 a ex:Club .
+
+ex:Club_79 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_80 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_81 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_82 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_83 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_84 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_85 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_86 a ex:Club .
+
+ex:Club_87 a ex:Club .
+
+ex:Club_88 a ex:Club .
+
+ex:Club_89 a ex:Club .
+
+ex:Club_90 a ex:Club .
+
+ex:Club_91 a ex:Club .
+
+ex:Club_92 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_93 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_94 a ex:Club .
+
+ex:Club_95 a ex:Club .
+
+ex:Club_96 a ex:Club .
+
+ex:Club_97 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_98 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_99 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_100 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_101 a ex:Club .
+
+ex:Club_102 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_103 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_104 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_105 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_106 a ex:Club .
+
+ex:Club_107 a ex:Club .
+
+ex:Club_108 a ex:Club .
+
+ex:Club_109 a ex:Club .
+
+ex:Club_110 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_111 a ex:Club .
+
+ex:Club_112 a ex:Club .
+
+ex:Club_113 a ex:Club .
+
+ex:Club_114 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_115 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_116 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_117 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_118 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_119 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_120 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_121 a ex:Club .
+
+ex:Club_122 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_123 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_124 a ex:Club .
+
+ex:Club_125 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_126 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_127 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_128 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_129 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_130 a ex:Club .
+
+ex:Club_131 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_132 a ex:Club .
+
+ex:Club_133 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_134 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_135 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_136 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_137 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_138 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_139 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_140 a ex:Club .
+
+ex:Club_141 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_142 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_143 a ex:Club .
+
+ex:Club_144 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_145 a ex:Club .
+
+ex:Club_146 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_147 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_148 a ex:Club .
+
+ex:Club_149 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_150 a ex:Club .
+
+ex:Club_151 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_152 a ex:Club .
+
+ex:Club_153 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_154 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_155 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_156 a ex:Club .
+
+ex:Club_157 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_158 a ex:Club .
+
+ex:Club_159 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_160 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_161 a ex:Club .
+
+ex:Club_162 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_163 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_164 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_165 a ex:Club .
+
+ex:Club_166 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_167 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_168 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_169 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_170 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_171 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_172 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_173 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_174 a ex:Club .
+
+ex:Club_175 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_176 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_177 a ex:Club .
+
+ex:Club_178 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_179 a ex:Club .
+
+ex:Club_180 a ex:Club .
+
+ex:Club_181 a ex:Club .
+
+ex:Club_182 a ex:Club .
+
+ex:Club_183 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_184 a ex:Club .
+
+ex:Club_185 a ex:Club .
+
+ex:Club_186 a ex:Club .
+
+ex:Club_187 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_188 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_189 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_190 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_191 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_192 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_193 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_194 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_195 a ex:Club .
+
+ex:Club_196 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_197 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_198 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_199 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_200 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_201 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_202 a ex:Club .
+
+ex:Club_203 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_204 a ex:Club .
+
+ex:Club_205 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_206 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_207 a ex:Club .
+
+ex:Club_208 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_209 a ex:Club .
+
+ex:Club_210 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_211 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_212 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_213 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_214 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_215 a ex:Club .
+
+ex:Club_216 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_217 a ex:Club .
+
+ex:Club_218 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_219 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_220 a ex:Club .
+
+ex:Club_221 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_222 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_223 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_224 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_225 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_226 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_227 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_228 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_229 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_230 a ex:Club .
+
+ex:Club_231 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_232 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_233 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_234 a ex:Club .
+
+ex:Club_235 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_236 a ex:Club .
+
+ex:Club_237 a ex:Club .
+
+ex:Club_238 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_239 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_240 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_241 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_242 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_243 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_244 a ex:Club .
+
+ex:Club_245 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_246 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_247 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_248 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_249 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_250 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_251 a ex:Club .
+
+ex:Club_252 a ex:Club .
+
+ex:Club_253 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_254 a ex:Club .
+
+ex:Club_255 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_256 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_257 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_258 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_259 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_260 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_261 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_262 a ex:Club .
+
+ex:Club_263 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_264 a ex:Club .
+
+ex:Club_265 a ex:Club .
+
+ex:Club_266 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_267 a ex:Club .
+
+ex:Club_268 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_269 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_270 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_271 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_272 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_273 a ex:Club .
+
+ex:Club_274 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_275 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_276 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_277 a ex:Club .
+
+ex:Club_278 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_279 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_280 a ex:Club .
+
+ex:Club_281 a ex:Club .
+
+ex:Club_282 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_283 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_284 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_285 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_286 a ex:Club .
+
+ex:Club_287 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_288 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_289 a ex:Club .
+
+ex:Club_290 a ex:Club .
+
+ex:Club_291 a ex:Club .
+
+ex:Club_292 a ex:Club .
+
+ex:Club_293 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_294 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_295 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_296 a ex:Club .
+
+ex:Club_297 a ex:Club .
+
+ex:Club_298 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_299 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_300 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_301 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_302 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_303 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_304 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_305 a ex:Club .
+
+ex:Club_306 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_307 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_308 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_309 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_310 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_311 a ex:Club .
+
+ex:Club_312 a ex:Club .
+
+ex:Club_313 a ex:Club .
+
+ex:Club_314 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_315 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_316 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_317 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_318 a ex:Club .
+
+ex:Club_319 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_320 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_321 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_322 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_323 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_324 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_325 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_326 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_327 a ex:Club .
+
+ex:Club_328 a ex:Club .
+
+ex:Club_329 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_330 a ex:Club .
+
+ex:Club_331 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_332 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_333 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_334 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_335 a ex:Club .
+
+ex:Club_336 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_337 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_338 a ex:Club .
+
+ex:Club_339 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_340 a ex:Club .
+
+ex:Club_341 a ex:Club .
+
+ex:Club_342 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_343 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_344 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_345 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_346 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_347 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_348 a ex:Club .
+
+ex:Club_349 a ex:Club .
+
+ex:Club_350 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_351 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_352 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_353 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_354 a ex:Club .
+
+ex:Club_355 a ex:Club .
+
+ex:Club_356 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_357 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_358 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_359 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_360 a ex:Club .
+
+ex:Club_361 a ex:Club .
+
+ex:Club_362 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_363 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_364 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_365 a ex:Club .
+
+ex:Club_366 a ex:Club .
+
+ex:Club_367 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_368 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_369 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_370 a ex:Club .
+
+ex:Club_371 a ex:Club .
+
+ex:Club_372 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_373 a ex:Club .
+
+ex:Club_374 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_375 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_376 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_377 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_378 a ex:Club .
+
+ex:Club_379 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_380 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_381 a ex:Club .
+
+ex:Club_382 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_383 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_384 a ex:Club .
+
+ex:Club_385 a ex:Club .
+
+ex:Club_386 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_387 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_388 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_389 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_390 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_391 a ex:Club .
+
+ex:Club_392 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_393 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Club_394 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_395 a ex:Club ;
+    ex:locatedIn ex:Country_11 .
+
+ex:Club_396 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_397 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_398 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_399 a ex:Club .
+
+ex:Club_400 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_401 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_402 a ex:Club .
+
+ex:Club_403 a ex:Club .
+
+ex:Club_404 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_405 a ex:Club .
+
+ex:Club_406 a ex:Club ;
+    ex:locatedIn ex:Country_10 .
+
+ex:Club_407 a ex:Club .
+
+ex:Club_408 a ex:Club ;
+    ex:locatedIn ex:Country_12 .
+
+ex:Club_409 a ex:Club ;
+    ex:locatedIn ex:Country_1 .
+
+ex:Club_410 a ex:Club ;
+    ex:locatedIn ex:Country_2 .
+
+ex:Club_411 a ex:Club ;
+    ex:locatedIn ex:Country_3 .
+
+ex:Club_412 a ex:Club ;
+    ex:locatedIn ex:Country_4 .
+
+ex:Club_413 a ex:Club .
+
+ex:Club_414 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_415 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_416 a ex:Club ;
+    ex:locatedIn ex:Country_8 .
+
+ex:Club_417 a ex:Club ;
+    ex:locatedIn ex:Country_9 .
+
+ex:Country_1 a ex:Country .
+
+ex:Country_2 a ex:Country .
+
+ex:Country_3 a ex:Country .
+
+ex:Country_4 a ex:Country .
+
+ex:Country_5 a ex:Country .
+
+ex:Country_6 a ex:Country .
+
+ex:Country_7 a ex:Country .
+
+ex:Country_8 a ex:Country .
+
+ex:Country_9 a ex:Country .
+
+ex:Country_10 a ex:Country .
+
+ex:Country_11 a ex:Country .
+
+ex:Country_12 a ex:Country .
+
+ex:Club_105 ex:note ex:Club_172 .
+ex:Club_225 ex:note ex:Club_112 .
+ex:Player_39 ex:note ex:Club_283 .
+ex:Club_407 ex:note ex:Club_347 .
+ex:Club_17 ex:note ex:Player_280 .
+ex:Player_216 ex:note ex:Player_17 .
+ex:Club_217 ex:note ex:Club_388 .
+ex:Player_364 ex:note ex:Player_293 .
+ex:Player_219 ex:note ex:Player_113 .
+ex:Player_68 ex:note ex:Club_40 .
+ex:Player_156 ex:note ex:Player_285 .
+ex:Club_407 ex:note ex:Player_250 .
+ex:Player_170 ex:note ex:Club_91 .
+ex:Club_271 ex:note ex:Player_89 .
+ex:Club_16 ex:note ex:Player_348 .
+ex:Club_132 ex:note ex:Player_267 .
+ex:Player_137 ex:note ex:Club_11 .
+ex:Club_180 ex:note ex:Player_259 .
+ex:Club_15 ex:note ex:Club_7 .
+ex:Player_167 ex:note ex:Club_87 .
+ex:Player_57 ex:note ex:Club_170 .
+ex:Player_318 ex:note ex:Club_253 .
+ex:Player_182 ex:note ex:Player_165 .
+ex:Country_1 ex:note ex:Club_111 .
+ex:Club_141 ex:note ex:Club_371 .
+ex:Player_57 ex:note ex:Country_7 .
+ex:Club_247 ex:note ex:Club_121 .
+ex:Club_311 ex:note ex:Club_94 .
+ex:Club_198 ex:note ex:Club_36 .
+ex:Player_339 ex:note ex:Club_295 .
+ex:Club_220 ex:note ex:Club_188 .
+ex:Club_96 ex:note ex:Club_405 .
+ex:Player_213 ex:note ex:Club_172 .
+ex:Club_386 ex:note ex:Player_11 .
+ex:Club_295 ex:note ex:Club_326 .
+ex:Club_257 ex:note ex:Club_250 .
+ex:Player_69 ex:note ex:Club_118 .
+ex:Player_134 ex:note ex:Player_126 .
+ex:Player_193 ex:note ex:Player_186 .
+ex:Club_354 ex:note ex:Player_346 .
+ex:Player_217 ex:note ex:Player_185 .
+ex:Club_358 ex:note ex:Club_203 .
+ex:Player_72 ex:note ex:Club_254 .
+ex:Club_108 ex:note ex:Player_61 .
+ex:Club_181 ex:note ex:Player_96 .
+ex:Club_348 ex:note ex:Club_62 .
+ex:Player_263 ex:note ex:Club_225 .
+ex:Club_4 ex:note ex:Player_177 .
+ex:Player_314 ex:note ex:Player_155 .
+ex:Player_333 ex:note ex:Player_334 .
+ex:Club_298 ex:note ex:Club_36 .
+ex:Club_253 ex:note ex:Player_265 .
+ex:Club_350 ex:note ex:Club_120 .
+ex:Player_91 ex:note ex:Player_128 .
+ex:Club_349 ex:note ex:Player_189 .
+ex:Club_257 ex:note ex:Club_29 .
+ex:Player_107 ex:note ex:Club_119 .
+ex:Club_105 ex:note ex:Player_338 .
+ex:Club_226 ex:note ex:Club_137 .
+ex:Club_198 ex:note ex:Player_67 .
+ex:Player_127 ex:note ex:Player_157 .
+ex:Club_300 ex:note ex:Player_318 .
+ex:Club_270 ex:note ex:Club_150 .
+ex:Club_406 ex:note ex:Club_123 .
+ex:Player_234 ex:note ex:Player_193 .
+ex:Player_29 ex:note ex:Club_58 .
+ex:Club_356 ex:note ex:Player_166 .
+ex:Player_125 ex:note ex:Club_11 .
+ex:Player_244 ex:note ex:Club_223 .
+ex:Club_289 ex:note ex:Club_42 .
+ex:Club_121 ex:note ex:Player_139 .
+ex:Club_344 ex:note ex:Club_366 .
+ex:Player_296 ex:note ex:Club_208 .
+ex:Club_393 ex:note ex:Player_104 .
+ex:Club_157 ex:note ex:Club_209 .
+ex:Club_192 ex:note ex:Player_58 .
+ex:Player_140 ex:note ex:Club_376 .
+ex:Club_3 ex:note ex:Player_178 .
+ex:Player_149 ex:note ex:Club_28 .
+ex:Player_127 ex:note ex:Player_346 .
+ex:Club_367 ex:note ex:Club_270 .
+ex:Club_134 ex:note ex:Club_68 .
+ex:Club_409 ex:note ex:Club_270 .
+ex:Club_139 ex:note ex:Club_206 .
+ex:Club_226 ex:note ex:Club_270 .
+ex:Player_61 ex:note ex:Club_320 .
+ex:Player_77 ex:note ex:Player_185 .
+ex:Player_314 ex:note ex:Player_203 .
+ex:Player_310 ex:note ex:Player_362 .
+ex:Club_371 ex:note ex:Player_316 .
+ex:Club_2 ex:note ex:Club_130 .
+ex:Club_372 ex:note ex:Club_348 .
+ex:Club_417 ex:note ex:Player_102 .
+ex:Player_59 ex:note ex:Player_319 .
+ex:Player_322 ex:note ex:Club_284 .
+ex:Club_166 ex:note ex:Player_356 .
+ex:Club_29 ex:note ex:Club_398 .
+ex:Player_261 ex:note ex:Player_213 .
+ex:Player_201 ex:note ex:Player_17 .
+ex:Player_67 ex:note ex:Club_301 .
+ex:Player_198 ex:note ex:Player_118 .
+ex:Player_315 ex:note ex:Player_138 .
+ex:Club_153 ex:note ex:Club_141 .
+ex:Club_408 ex:note ex:Club_202 .
+ex:Club_136 ex:note ex:Club_332 .
+ex:Club_170 ex:note ex:Club_52 .
+ex:Club_87 ex:note ex:Club_245 .
+ex:Player_285 ex:note ex:Club_249 .
+ex:Club_334 ex:note ex:Club_11 .
+ex:Player_85 ex:note ex:Player_38 .
+ex:Club_110 ex:note ex:Player_5 .
+ex:Club_18 ex:note ex:Player_80 .
+ex:Club_220 ex:note ex:Player_219 .
+ex:Club_184 ex:note ex:Player_246 .
+ex:Club_247 ex:note ex:Club_57 .
+ex:Club_12 ex:note ex:Club_130 .
+ex:Player_167 ex:note ex:Club_5 .
+ex:Club_4 ex:note ex:Player_185 .
+ex:Player_313 ex:note ex:Player_186 .
+ex:Player_271 ex:note ex:Club_194 .
+ex:Club_285 ex:note ex:Club_37 .
+ex:Player_317 ex:note ex:Club_239 .
+ex:Club_245 ex:note ex:Club_236 .
+ex:Player_269 ex:note ex:Club_202 .
+ex:Club_352 ex:note ex:Club_125 .
+ex:Player_284 ex:note ex:Club_140 .
+ex:Club_233 ex:note ex:Club_330 .
+ex:Club_411 ex:note ex:Player_165 .
+ex:Club_54 ex:note ex:Player_207 .
+ex:Player_15 ex:note ex:Player_5 .
+ex:Player_103 ex:note ex:Club_207 .
+ex:Country_10 ex:note ex:Player_93 .
+ex:Player_137 ex:note ex:Club_306 .
+ex:Player_291 ex:note ex:Player_35 .
+ex:Player_76 ex:note ex:Club_133 .
+ex:Club_216 ex:note ex:Club_57 .
+ex:Club_393 ex:note ex:Player_101 .
+ex:Club_313 ex:note ex:Club_222 .
+ex:Player_254 ex:note ex:Player_45 .
+ex:Club_385 ex:note ex:Player_298 .
+ex:Player_178 ex:note ex:Player_129 .
+ex:Club_57 ex:note ex:Player_5 .
+ex:Player_246 ex:note ex:Player_302 .
+ex:Player_104 ex:note ex:Club_283 .
+ex:Player_167 ex:note ex:Player_103 .
+ex:Player_324 ex:note ex:Club_403 .
+ex:Club_317 ex:note ex:Club_250 .
+ex:Club_383 ex:note ex:Player_307 .
+ex:Club_412 ex:note ex:Player_327 .
+ex:Player_113 ex:note ex:Club_141 .
+ex:Club_153 ex:note ex:Club_176 .
+ex:Player_18 ex:note ex:Player_3 .
+ex:Club_256 ex:note ex:Player_248 .
+ex:Player_176 ex:note ex:Club_154 .

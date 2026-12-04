@@ -1,0 +1,78 @@
+@prefix ex: <http://example.org/> .
+
+ex:Player_1 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_22 .
+
+ex:Player_7 a ex:Player ;
+    ex:nationality ex:Country_5 ;
+    ex:playsFor ex:Club_5,
+        ex:Club_8,
+        ex:Club_9,
+        ex:Club_16,
+        ex:Club_17,
+        ex:Club_22 .
+
+ex:Player_9 a ex:Player ;
+    ex:nationality ex:Country_2 ;
+    ex:playsFor ex:Club_12,
+        ex:Club_21,
+        ex:Club_22 .
+
+ex:Player_12 a ex:Player .
+
+ex:Player_13 a ex:Player ;
+    ex:playsFor ex:Club_22 .
+
+ex:Player_14 a ex:Player ;
+    ex:nationality ex:Country_7 .
+
+ex:Player_15 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Organisation_1 .
+
+ex:Player_16 a ex:Player ;
+    ex:nationality ex:Country_7 ;
+    ex:playsFor ex:Club_3 .
+
+ex:Club_1 a ex:Club .
+
+ex:Club_2 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_3 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_5 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Club_8 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_9 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_12 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_16 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_17 a ex:Club ;
+    ex:locatedIn ex:Country_5 .
+
+ex:Club_21 a ex:Club ;
+    ex:locatedIn ex:Country_6 .
+
+ex:Club_22 a ex:Club ;
+    ex:locatedIn ex:Country_7 .
+
+ex:Country_2 a ex:Country .
+
+ex:Country_5 a ex:Country .
+
+ex:Country_6 a ex:Country .
+
+ex:Country_7 a ex:Country .
+
+ex:Organisation_1 a ex:Organisation .

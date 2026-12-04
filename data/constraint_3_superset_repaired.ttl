@@ -1,0 +1,87 @@
+@prefix ns1: <http://example.org/> .
+
+ns1:Club_1 a ns1:Club .
+
+ns1:Club_2 a ns1:Club ;
+    ns1:locatedIn ns1:Country_7 .
+
+ns1:Player_1 a ns1:Player ;
+    ns1:nationality ns1:Country_7 ;
+    ns1:playsFor ns1:Club_22,
+        ns1:Player_9 .
+
+ns1:Player_12 a ns1:Player ;
+    ns1:nationality ns1:Player_9 ;
+    ns1:playsFor ns1:Player_9 .
+
+ns1:Player_13 a ns1:Player ;
+    ns1:nationality ns1:Player_9 ;
+    ns1:playsFor ns1:Club_22 .
+
+ns1:Player_14 a ns1:Player ;
+    ns1:nationality ns1:Country_7 ;
+    ns1:playsFor ns1:Player_9 .
+
+ns1:Player_15 a ns1:Player ;
+    ns1:nationality ns1:Country_7 ;
+    ns1:playsFor ns1:Organisation_1,
+        ns1:Player_9 .
+
+ns1:Player_16 a ns1:Player ;
+    ns1:nationality ns1:Country_7 ;
+    ns1:playsFor ns1:Club_3,
+        ns1:Player_9 .
+
+ns1:Club_12 a ns1:Club ;
+    ns1:locatedIn ns1:Country_5 .
+
+ns1:Club_16 a ns1:Club ;
+    ns1:locatedIn ns1:Country_5 .
+
+ns1:Club_17 a ns1:Club ;
+    ns1:locatedIn ns1:Country_5 .
+
+ns1:Club_21 a ns1:Club ;
+    ns1:locatedIn ns1:Country_6 .
+
+ns1:Club_3 a ns1:Club ;
+    ns1:locatedIn ns1:Country_7 .
+
+ns1:Club_5 a ns1:Club ;
+    ns1:locatedIn ns1:Country_7 .
+
+ns1:Club_8 a ns1:Club ;
+    ns1:locatedIn ns1:Country_5 .
+
+ns1:Club_9 a ns1:Club ;
+    ns1:locatedIn ns1:Country_5 .
+
+ns1:Country_2 a ns1:Country .
+
+ns1:Country_6 a ns1:Country .
+
+ns1:Organisation_1 a ns1:Organisation .
+
+ns1:Player_7 a ns1:Player ;
+    ns1:nationality ns1:Country_5 ;
+    ns1:playsFor ns1:Club_16,
+        ns1:Club_17,
+        ns1:Club_22,
+        ns1:Club_5,
+        ns1:Club_8,
+        ns1:Club_9 .
+
+ns1:Club_22 a ns1:Club ;
+    ns1:locatedIn ns1:Country_7 .
+
+ns1:Country_5 a ns1:Country .
+
+ns1:Player_9 a ns1:Player ;
+    ns1:locatedIn ns1:Player_7 ;
+    ns1:nationality ns1:Country_2 ;
+    ns1:playsFor ns1:Club_12,
+        ns1:Club_21,
+        ns1:Club_22 .
+
+ns1:Country_7 a ns1:Country .
+
